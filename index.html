@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Bermuda Files — an interactive historical investigation into the Bermuda Triangle legend, its famous cases, evidence, and explanations.">
+  <meta name="theme-color" content="#08111b">
+  <title>THE BERMUDA FILES — Historical Investigation Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="cases.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="The Bermuda Files home">
+      <span class="brand-mark">BF</span>
+      <span>THE BERMUDA FILES</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#briefing">BRIEFING</a>
+      <a href="#map">MAP</a>
+      <a href="#cases">CASE FILES</a>
+      <a href="#evidence">EVIDENCE</a>
+      <a href="#verdict">VERDICT</a>
+    </nav>
+    <span class="top-status"><i></i> ARCHIVE ACCESS</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> HISTORICAL INVESTIGATION // FILE 001</p>
+        <h1>THE BERMUDA<br><em>FILES</em></h1>
+        <p class="hero-subtitle">A legend built on disappearances.<br>A record built on evidence.</p>
+        <p class="hero-copy">Enter the archive. Examine the reports. Separate what is documented from what is merely claimed.</p>
+        <a class="primary-button" href="#briefing">OPEN THE INVESTIGATION <span>↘</span></a>
+      </div>
+      <div class="hero-coordinates">
+        <span>ATLANTIC OCEAN</span>
+        <span>25° N — 71° W</span>
+      </div>
+      <div class="hero-index">BF / 001</div>
+    </section>
+
+    <section class="intro section-wrap" id="briefing">
+      <div class="section-kicker">01 / THE BRIEFING</div>
+      <div class="intro-grid">
+        <div>
+          <h2>Every mystery<br>has a <em>paper trail.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p class="lead">The Bermuda Triangle is a region of the western North Atlantic associated with stories of ships and aircraft disappearing under mysterious circumstances.</p>
+          <p>This archive investigates several well-known cases and the claims that grew around them. Your task is not to choose the most exciting explanation. It is to inspect the record, question the gaps, and decide what the evidence can actually support.</p>
+          <div class="notice"><span class="notice-icon">!</span><span><strong>INVESTIGATOR'S NOTE</strong> — The Bermuda Triangle has no universally agreed official boundaries, and research has not established that disappearances happen there more often than in other heavily travelled ocean regions.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard section-wrap">
+      <div class="section-kicker">02 / INVESTIGATION STATUS</div>
+      <div class="dashboard-grid">
+        <article class="stat-card"><span class="stat-label">ARCHIVE FILES</span><strong>03</strong><span class="stat-foot">Selected historical cases</span></article>
+        <article class="stat-card"><span class="stat-label">EVIDENCE TYPES</span><strong>04</strong><span class="stat-foot">Verified / Reported / Disputed / Unverified</span></article>
+        <article class="stat-card"><span class="stat-label">FINAL STATUS</span><strong class="status-open">OPEN</strong><span class="stat-foot">Review the record before deciding</span></article>
+      </div>
+    </section>
+
+    <section class="map-section section-wrap" id="map">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 / GEOGRAPHIC CONTEXT</div><h2>The <em>investigation</em> zone</h2></div>
+        <p class="section-description">A simplified locator map showing the commonly cited triangle area. It is illustrative, not a navigational chart or an official boundary.</p>
+      </div>
+      <div class="map-panel">
+        <div class="map-label map-label-top">NORTH ATLANTIC OCEAN <span>MAP // NOT TO SCALE</span></div>
+        <svg class="atlantic-map" viewBox="0 0 900 440" role="img" aria-label="Illustrative map marking Miami, Bermuda and Puerto Rico">
+          <defs>
+            <pattern id="oceanGrid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M 38 0 L 0 0 0 38" fill="none" stroke="#284252" stroke-width="0.7" opacity=".45"/></pattern>
+            <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102a39"/><stop offset="1" stop-color="#091923"/></linearGradient>
+          </defs>
+          <rect width="900" height="440" fill="url(#sea)"/>
+          <rect width="900" height="440" fill="url(#oceanGrid)"/>
+          <path d="M0 0 L185 0 L210 42 L195 80 L225 115 L190 148 L180 190 L142 220 L120 260 L80 280 L55 330 L0 350 Z" fill="#273b3d" stroke="#63716a" stroke-width="2"/>
+          <path d="M0 0 L185 0 L210 42 L195 80 L225 115 L190 148 L180 190 L142 220 L120 260 L80 280 L55 330 L0 350 Z" fill="none" stroke="#829087" stroke-width="1" opacity=".5"/>
+          <path d="M675 0 L900 0 L900 440 L830 440 L810 390 L785 350 L800 300 L770 255 L790 210 L750 175 L760 125 L720 90 Z" fill="#273b3d" stroke="#63716a" stroke-width="2"/>
+          <path d="M675 0 L900 0 L900 440 L830 440 L810 390 L785 350 L800 300 L770 255 L790 210 L750 175 L760 125 L720 90 Z" fill="none" stroke="#829087" stroke-width="1" opacity=".5"/>
+          <path d="M135 305 L330 110 L585 300 Z" fill="#d3a96c" fill-opacity=".07" stroke="#d3a96c" stroke-width="2" stroke-dasharray="8 8"/>
+          <path d="M135 305 L585 300" stroke="#d3a96c" stroke-width="1" opacity=".35"/>
+          <g class="map-point" transform="translate(135 305)"><circle r="7"/><circle r="15" class="pulse"/><text x="18" y="5">MIAMI</text></g>
+          <g class="map-point" transform="translate(330 110)"><circle r="7"/><circle r="15" class="pulse"/><text x="18" y="5">BERMUDA</text></g>
+          <g class="map-point" transform="translate(585 300)"><circle r="7"/><circle r="15" class="pulse"/><text x="18" y="5">PUERTO RICO</text></g>
+          <text x="280" y="225" class="map-water-label">SARGASSO SEA</text>
+          <text x="430" y="385" class="map-water-label">ATLANTIC OCEAN</text>
+          <text x="35" y="405" class="map-land-label">NORTH AMERICA</text>
+          <text x="790" y="405" class="map-land-label">CARIBBEAN</text>
+        </svg>
+        <div class="map-legend"><span><i class="legend-dot"></i> Commonly cited locations</span><span><i class="legend-dash"></i> Approximate popular-triangle outline</span></div>
+      </div>
+    </section>
+
+    <section class="cases-section section-wrap" id="cases">
+      <div class="section-heading">
+        <div><div class="section-kicker">04 / ARCHIVED INCIDENTS</div><h2>Open the <em>case files</em></h2></div>
+        <p class="section-description">Read the documented background first. Each case contains known facts, uncertainties, and questions for the investigator.</p>
+      </div>
+      <div class="case-grid" id="caseGrid"></div>
+    </section>
+
+    <section class="evidence-section section-wrap" id="evidence">
+      <div class="section-heading">
+        <div><div class="section-kicker">05 / EVIDENCE ROOM</div><h2>Classify the <em>record</em></h2></div>
+        <p class="section-description">Not every statement has the same reliability. Use these labels when reviewing the archive.</p>
+      </div>
+      <div class="evidence-grid">
+        <article class="evidence-card"><span class="evidence-tag verified">VERIFIED</span><h3>Supported by reliable records</h3><p>Confirmed by official documents, contemporary records, or multiple dependable sources.</p></article>
+        <article class="evidence-card"><span class="evidence-tag reported">REPORTED</span><h3>Recorded as an account</h3><p>A source reports it, but the claim may not be independently confirmed.</p></article>
+        <article class="evidence-card"><span class="evidence-tag disputed">DISPUTED</span><h3>Sources disagree</h3><p>Details, interpretations, or the reliability of the account are contested.</p></article>
+        <article class="evidence-card"><span class="evidence-tag unverified">UNVERIFIED</span><h3>Insufficient support</h3><p>A claim without adequate evidence. Do not treat repetition as proof.</p></article>
+      </div>
+      <div class="evidence-rule"><span>ARCHIVE RULE</span> A dramatic claim is not automatically a strong claim. Ask who recorded it, when, and what evidence supports it.</div>
+    </section>
+
+    <section class="theories-section section-wrap">
+      <div class="section-heading">
+        <div><div class="section-kicker">06 / EXPLANATION REVIEW</div><h2>Test the <em>theories</em></h2></div>
+        <p class="section-description">Some explanations are grounded in known ocean and aviation conditions. Others are popular stories that lack reliable evidence.</p>
+      </div>
+      <div class="theory-list">
+        <article><span class="theory-number">01</span><div><h3>Severe weather</h3><p>Storms and rapidly changing weather can create dangerous conditions for ships and aircraft.</p></div><span class="theory-rating grounded">KNOWN RISK</span></article>
+        <article><span class="theory-number">02</span><div><h3>Navigation and human factors</h3><p>Navigation errors, equipment problems, communication difficulties, and decision-making can contribute to accidents.</p></div><span class="theory-rating grounded">KNOWN RISK</span></article>
+        <article><span class="theory-number">03</span><div><h3>Ocean conditions</h3><p>The Gulf Stream, currents, deep water, and changing sea conditions can complicate search and recovery operations.</p></div><span class="theory-rating grounded">KNOWN FACTORS</span></article>
+        <article><span class="theory-number">04</span><div><h3>Paranormal explanations</h3><p>Stories involving portals, Atlantis, or extraterrestrials are part of popular culture, but they are not supported by reliable evidence as explanations for these incidents.</p></div><span class="theory-rating unsupported">NO RELIABLE PROOF</span></article>
+      </div>
+    </section>
+
+    <section class="ocean-section">
+      <div class="ocean-inner section-wrap">
+        <div class="section-kicker">07 / THE ENVIRONMENT</div>
+        <h2>The ocean is not<br>an empty <em>background.</em></h2>
+        <p>It is an active, changing environment. Strong currents, weather systems, depth, and distance can make an incident difficult to investigate. Understanding the setting matters just as much as understanding the story.</p>
+        <div class="ocean-facts">
+          <div><strong>GULF STREAM</strong><span>A powerful current in the North Atlantic.</span></div>
+          <div><strong>DEEP WATER</strong><span>Large areas are difficult to search and survey.</span></div>
+          <div><strong>WEATHER</strong><span>Conditions can change across open ocean.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="investigator-section section-wrap">
+      <div class="section-kicker">08 / INVESTIGATOR TRAINING</div>
+      <div class="quiz-panel">
+        <div class="quiz-copy"><span class="mini-label">FINAL CHECK // 01</span><h2>Can you separate<br><em>fact from legend?</em></h2><p>One quick question before you submit your assessment.</p></div>
+        <div class="quiz-question">
+          <p id="quizQuestion">Which statement best reflects the current evidence about the Bermuda Triangle?</p>
+          <div id="quizOptions" class="quiz-options">
+            <button data-answer="a">It is officially recognised as a uniquely dangerous region.</button>
+            <button data-answer="b">There is no reliable evidence that disappearances occur there more often than in other busy ocean areas.</button>
+            <button data-answer="c">Every disappearance has been explained by paranormal activity.</button>
+          </div>
+          <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="verdict-section section-wrap" id="verdict">
+      <div class="section-kicker">09 / FINAL ASSESSMENT</div>
+      <div class="verdict-box">
+        <div class="verdict-stamp">CASE<br>OPEN</div>
+        <div>
+          <h2>Your verdict<br>starts with <em>evidence.</em></h2>
+          <p>The Bermuda Triangle is a compelling legend, but a legend is not proof of a paranormal cause. The responsible conclusion is to examine each incident individually, acknowledge what remains unknown, and avoid claiming certainty where the records do not provide it.</p>
+          <button class="outline-button" id="completeButton">MARK INVESTIGATION REVIEWED</button>
+          <p class="completion-message" id="completionMessage" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand"><span class="brand-mark">BF</span><span>THE BERMUDA FILES</span></div>
+    <p>AN INDEPENDENT EDUCATIONAL PROJECT — NOT AN OFFICIAL GOVERNMENT ARCHIVE.</p>
+    <p class="footer-small">Historical claims should be checked against the cited original records. Illustrative map and interface elements are not official documents.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="modal" id="caseModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close case file">×</button>
+      <div class="section-kicker" id="modalNumber">CASE FILE</div>
+      <span class="modal-status">ARCHIVE RECORD // EDUCATIONAL SUMMARY</span>
+      <h2 id="modalTitle">Case title</h2>
+      <p class="modal-date" id="modalDate"></p>
+      <p id="modalSummary" class="modal-summary"></p>
+      <div class="modal-columns">
+        <div><h3>DOCUMENTED RECORD</h3><ul id="modalFacts"></ul></div>
+        <div><h3>WHAT REMAINS UNCERTAIN</h3><ul id="modalUnknowns"></ul></div>
+      </div>
+      <div class="source-box"><strong>STARTING SOURCES</strong><p id="modalSources"></p></div>
+    </article>
+  </div>
+</body>
+</html>
